@@ -1,0 +1,317 @@
+{
+  "method": "Viterbi path: visible body joints, image-center proximity, apparent height, overlap penalty, track-switch penalty and normalized 2D pose agreement. Track IDs are anonymous fragments, not verified identities.",
+  "segments": [
+    {
+      "start_frame": 0,
+      "stop_frame_exclusive": 184,
+      "track_id": 2,
+      "anchor_count": 46
+    },
+    {
+      "start_frame": 184,
+      "stop_frame_exclusive": 216,
+      "track_id": 4,
+      "anchor_count": 8
+    },
+    {
+      "start_frame": 216,
+      "stop_frame_exclusive": 220,
+      "track_id": 2,
+      "anchor_count": 1
+    },
+    {
+      "start_frame": 220,
+      "stop_frame_exclusive": 224,
+      "track_id": 5,
+      "anchor_count": 1
+    },
+    {
+      "start_frame": 224,
+      "stop_frame_exclusive": 240,
+      "track_id": 4,
+      "anchor_count": 4
+    },
+    {
+      "start_frame": 240,
+      "stop_frame_exclusive": 244,
+      "track_id": 5,
+      "anchor_count": 1
+    },
+    {
+      "start_frame": 244,
+      "stop_frame_exclusive": 252,
+      "track_id": 8,
+      "anchor_count": 2
+    },
+    {
+      "start_frame": 252,
+      "stop_frame_exclusive": 520,
+      "track_id": 5,
+      "anchor_count": 67
+    },
+    {
+      "start_frame": 520,
+      "stop_frame_exclusive": 552,
+      "track_id": 3,
+      "anchor_count": 8
+    },
+    {
+      "start_frame": 552,
+      "stop_frame_exclusive": 756,
+      "track_id": 8,
+      "anchor_count": 51
+    },
+    {
+      "start_frame": 756,
+      "stop_frame_exclusive": 808,
+      "track_id": 20,
+      "anchor_count": 13
+    },
+    {
+      "start_frame": 808,
+      "stop_frame_exclusive": 1152,
+      "track_id": 8,
+      "anchor_count": 86
+    },
+    {
+      "start_frame": 1152,
+      "stop_frame_exclusive": 1176,
+      "track_id": 27,
+      "anchor_count": 6
+    },
+    {
+      "start_frame": 1176,
+      "stop_frame_exclusive": 1196,
+      "track_id": 8,
+      "anchor_count": 5
+    },
+    {
+      "start_frame": 1196,
+      "stop_frame_exclusive": 1268,
+      "track_id": 3,
+      "anchor_count": 18
+    },
+    {
+      "start_frame": 1268,
+      "stop_frame_exclusive": 1656,
+      "track_id": 8,
+      "anchor_count": 97
+    },
+    {
+      "start_frame": 1656,
+      "stop_frame_exclusive": 2192,
+      "track_id": 3,
+      "anchor_count": 134
+    },
+    {
+      "start_frame": 2192,
+      "stop_frame_exclusive": 2316,
+      "track_id": 50,
+      "anchor_count": 31
+    },
+    {
+      "start_frame": 2316,
+      "stop_frame_exclusive": 2796,
+      "track_id": 3,
+      "anchor_count": 120
+    },
+    {
+      "start_frame": 2796,
+      "stop_frame_exclusive": 3168,
+      "track_id": 27,
+      "anchor_count": 93
+    },
+    {
+      "start_frame": 3168,
+      "stop_frame_exclusive": 3388,
+      "track_id": 89,
+      "anchor_count": 55
+    },
+    {
+      "start_frame": 3388,
+      "stop_frame_exclusive": 3584,
+      "track_id": 3,
+      "anchor_count": 49
+    },
+    {
+      "start_frame": 3584,
+      "stop_frame_exclusive": 3784,
+      "track_id": 68,
+      "anchor_count": 50
+    },
+    {
+      "start_frame": 3784,
+      "stop_frame_exclusive": 3788,
+      "track_id": 98,
+      "anchor_count": 1
+    },
+    {
+      "start_frame": 3788,
+      "stop_frame_exclusive": 3824,
+      "track_id": 68,
+      "anchor_count": 9
+    },
+    {
+      "start_frame": 3824,
+      "stop_frame_exclusive": 4244,
+      "track_id": 89,
+      "anchor_count": 105
+    },
+    {
+      "start_frame": 4244,
+      "stop_frame_exclusive": 4248,
+      "track_id": 3,
+      "anchor_count": 1
+    },
+    {
+      "start_frame": 4248,
+      "stop_frame_exclusive": 4576,
+      "track_id": 89,
+      "anchor_count": 82
+    },
+    {
+      "start_frame": 4576,
+      "stop_frame_exclusive": 5064,
+      "track_id": 120,
+      "anchor_count": 122
+    },
+    {
+      "start_frame": 5064,
+      "stop_frame_exclusive": 5296,
+      "track_id": 3,
+      "anchor_count": 58
+    },
+    {
+      "start_frame": 5296,
+      "stop_frame_exclusive": 5332,
+      "track_id": 122,
+      "anchor_count": 9
+    },
+    {
+      "start_frame": 5332,
+      "stop_frame_exclusive": 5352,
+      "track_id": 135,
+      "anchor_count": 5
+    },
+    {
+      "start_frame": 5352,
+      "stop_frame_exclusive": 5412,
+      "track_id": 142,
+      "anchor_count": 15
+    },
+    {
+      "start_frame": 5412,
+      "stop_frame_exclusive": 5508,
+      "track_id": 147,
+      "anchor_count": 24
+    },
+    {
+      "start_frame": 5508,
+      "stop_frame_exclusive": 5556,
+      "track_id": 3,
+      "anchor_count": 12
+    },
+    {
+      "start_frame": 5556,
+      "stop_frame_exclusive": 5576,
+      "track_id": 117,
+      "anchor_count": 5
+    },
+    {
+      "start_frame": 5576,
+      "stop_frame_exclusive": 6080,
+      "track_id": 3,
+      "anchor_count": 126
+    },
+    {
+      "start_frame": 6080,
+      "stop_frame_exclusive": 6128,
+      "track_id": 163,
+      "anchor_count": 12
+    },
+    {
+      "start_frame": 6128,
+      "stop_frame_exclusive": 6376,
+      "track_id": 164,
+      "anchor_count": 62
+    },
+    {
+      "start_frame": 6376,
+      "stop_frame_exclusive": 7028,
+      "track_id": 173,
+      "anchor_count": 163
+    },
+    {
+      "start_frame": 7028,
+      "stop_frame_exclusive": 7440,
+      "track_id": 175,
+      "anchor_count": 103
+    },
+    {
+      "start_frame": 7440,
+      "stop_frame_exclusive": 7460,
+      "track_id": 163,
+      "anchor_count": 5
+    },
+    {
+      "start_frame": 7460,
+      "stop_frame_exclusive": 7864,
+      "track_id": 175,
+      "anchor_count": 101
+    },
+    {
+      "start_frame": 7864,
+      "stop_frame_exclusive": 8192,
+      "track_id": 184,
+      "anchor_count": 82
+    },
+    {
+      "start_frame": 8192,
+      "stop_frame_exclusive": 8972,
+      "track_id": 185,
+      "anchor_count": 195
+    },
+    {
+      "start_frame": 8972,
+      "stop_frame_exclusive": 8992,
+      "track_id": 175,
+      "anchor_count": 5
+    },
+    {
+      "start_frame": 8992,
+      "stop_frame_exclusive": 9364,
+      "track_id": 185,
+      "anchor_count": 93
+    },
+    {
+      "start_frame": 9364,
+      "stop_frame_exclusive": 9508,
+      "track_id": 192,
+      "anchor_count": 36
+    },
+    {
+      "start_frame": 9508,
+      "stop_frame_exclusive": 9560,
+      "track_id": 203,
+      "anchor_count": 13
+    },
+    {
+      "start_frame": 9560,
+      "stop_frame_exclusive": 10324,
+      "track_id": 207,
+      "anchor_count": 191
+    },
+    {
+      "start_frame": 10324,
+      "stop_frame_exclusive": 10644,
+      "track_id": 226,
+      "anchor_count": 80
+    },
+    {
+      "start_frame": 10644,
+      "stop_frame_exclusive": 10794,
+      "track_id": -1,
+      "anchor_count": 38
+    }
+  ]
+}

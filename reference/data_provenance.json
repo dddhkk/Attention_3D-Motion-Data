@@ -1,0 +1,9 @@
+{
+  "source_url": "https://www.youtube.com/watch?v=Sv2MLXAT8Bw",
+  "source_sha256": "c1f2cbef4a3aedabd4c3ea932c105b9cb72ae08501d0059fa7a3d24e8092dcd2",
+  "selection": "Center-visible composite of different performers, recorded in selection_anchors.csv and center_segments.json",
+  "source_frames": 10794,
+  "fps": 59.94005994005994,
+  "raw_estimates": "MediaPipe Pose Heavy, hip-relative model-estimated meters",
+  "not_ground_truth": true
+}

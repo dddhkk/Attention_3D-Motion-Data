@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.mp4
+results/*.mp4
+results/*.csv
+results/*.npy
+results/*.npz
+
+work_chunks/
+data/footwear_features.npy
